@@ -1,11 +1,11 @@
 pipeline {
   agent {
-    docker { image 'node:16-alpine' }
+    docker { image 'httpd:2.4-alpine' }
   }
   stages {
     stage('Test') {
       steps {
-        sh 'node --version'
+        sh 'httpd -v'
       }
     }
   }
